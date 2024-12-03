@@ -12,6 +12,16 @@ G12-hc's ro-visualisation is built to support a PostgreSQL database passed into 
 - More Visualisations if wanted
 In a web-front end created with the aid a CSS library (Bootstrap.js).
 
+## Technologies / Libraries
+### Frontend
+
+[Bootstrap](https://getbootstrap.com/) as a frontend toolkit
+[Plotly.js](https://plotly.com/javascript/) used due to its high-level nature allowing front-end to be easier, being fit to our client brief
+
+### Backend
+
+Backend serves static content (HTML, JS, etc.), and responds to a requests from the frontend to send data. For our very simple purposes [FastAPI](https://fastapi.tiangolo.com/) should be more than enough, along with [psycopg2](https://www.psycopg.org/) to talk to the PostgreSQL database.
+
 ## Objectives
 Specifically, the objectives of the project are to
 - Gain insights into projects by creating interesting visualisations of project source code file size measures.
