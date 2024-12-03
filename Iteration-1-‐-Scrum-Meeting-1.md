@@ -10,7 +10,6 @@ Decide on Visualisation Library (
 Design Mockup (Sketches / Digital) [(Issue)](https://github.com/G12-hc/ro-visualisation/issues/3)
 Visualisation Mockup (Research existing libraries d3.js plotly.js chart.js) [(Issue)](https://github.com/G12-hc/ro-visualisation/issues/4)
 
-# Back End
-Dylan / Jake
+# Back End (Dylan / Jake)
 Interfaces (from Class Diagram)
 
