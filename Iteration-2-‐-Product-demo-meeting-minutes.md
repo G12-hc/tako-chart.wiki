@@ -1,0 +1,21 @@
+- Progress
+	- Still working on Github api integration
+	- can switch repos
+	- talks to backend now
+	- showcasing different chart types
+	- some text inconsistencies and ui clutter, will be fixed later
+	- working on repositories comparison page still
+- graphs we'll implement in iteration 3:
+	- heatmap of commits per weekday
+	- line count ranges histogram
+- trouble with github api
+	- database doesn't include share of languages in a repo (number of bytes in language)
+	- solution suggested by joey: could use file extensions as a heuristic to determine language
+- "byte size" in brief means line count
+- researching classification models (machine learning thing in brief)
+	- to implement pie chart showing commits by kind (refactor, feat, etc.)
+- suggestions by joey:
+	- allow enlarging graphs (e.g. overlay, fullscreen)
+	- commits per author pie chart, show more information
+		- like list of commits per author, or kinds of commits maybe?
+	- show tables in comparison page for differences between repos
