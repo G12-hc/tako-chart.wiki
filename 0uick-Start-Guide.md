@@ -21,11 +21,11 @@ This project is primarily built for deployment in a linux-based environment. Dep
 4. Populate the database with the SQL file `sudo -u postgres psql -U postgres -d hackcamp -a -f /path/to/.sql_file`
 
 # 3. Clone Repository
-`git clone https://github.com/G12-hc/tako-chart.git`<br>
-`cd tako-chart`
+Clone Directory: `git clone https://github.com/G12-hc/tako-chart.git`<br>
+Navigate to repository directory: `cd tako-chart`
 
 # 4. Install Python Dependencies
-- Install Dependencies and Setup Virtual Environment: `make venv`
+Install Dependencies and Setup Virtual Environment: `make venv`
 
 # 5. Start Webserver
 `make dev-server`
