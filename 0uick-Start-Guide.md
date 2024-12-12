@@ -11,6 +11,7 @@ This project is primarily built for deployment in a linux-based environment. Dep
 - libpq-dev
 - cloc
 - postgresql-16 (minimum)
+- make (optional)
 
 # 2. Initialise Database
 ### Note: If you are reading this Quick Start Guide, you should already have the SQL file to populate the database.
