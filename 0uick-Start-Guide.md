@@ -21,7 +21,7 @@ This project is primarily built for deployment in a linux-based environment. Dep
 4. Populate the database with the SQL file `sudo -u postgres psql -U postgres -d hackcamp -a -f /path/to/.sql_file`
 
 # 3. Clone Repository
-`git clone https://github.com/G12-hc/tako-chart.git`
+`git clone https://github.com/G12-hc/tako-chart.git`\n
 `cd tako-chart`
 
 # 4. Install Python Dependencies
