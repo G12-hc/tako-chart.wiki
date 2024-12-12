@@ -9,6 +9,7 @@ This project is primarily built for deployment in a linux-based environment. Dep
 - python3.12
 - python3.12-venv
 - libpq-dev
+- cloc
 - postgresql-16 (minimum)
 
 # 2. Initialise Database
