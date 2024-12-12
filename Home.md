@@ -14,13 +14,11 @@ In a web-front end created with the aid a CSS library (Bootstrap.js).
 
 ## Technologies / Libraries
 ### Frontend
-
-[Bootstrap](https://getbootstrap.com/) as a frontend toolkit
 [Plotly.js](https://plotly.com/javascript/) used due to its high-level nature allowing front-end to be easier, being fit to our client brief
 
 ### Backend
 
-Backend serves static content (HTML, JS, etc.), and responds to a requests from the frontend to send data. For our very simple purposes [FastAPI](https://fastapi.tiangolo.com/) should be more than enough, along with [psycopg2](https://www.psycopg.org/) to talk to the PostgreSQL database.
+Backend serves static content (HTML, JS, etc.), and responds to a requests from the frontend to send data. For our very simple purposes [FastAPI](https://fastapi.tiangolo.com/) should be more than enough, along with [psycopg](https://www.psycopg.org/) to talk to the PostgreSQL database.
 
 ## Objectives
 Specifically, the objectives of the project are to
