@@ -1,1 +1,0 @@
-Currently, the lines of code bar chart displays every file it can on the X-Axis. This looks out of place and messy, requiring a modification of chart layout, or trying to remove them altogether.
