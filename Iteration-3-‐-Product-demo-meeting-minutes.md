@@ -1,0 +1,11 @@
+- home page more responsive
+- fullscreen button added
+- functional files per line added
+- commits over time historam
+- compare page added
+	- some bugs and css problems, but mostly just polish
+- repository management page added
+	- deletion not added yet
+	- fetching github added
+- suggestions from client:
+	- looks good! no suggestions given
